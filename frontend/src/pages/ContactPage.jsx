@@ -215,9 +215,9 @@ const ContactPage = () => {
           <div className="absolute bottom-6 left-6 sm:bottom-10 sm:left-10 bg-white rounded-xl shadow-xl px-6 py-5 max-w-xs">
             <div className="text-lg font-bold text-brand-navy">Arlington, VA</div>
             <div className="text-slate-500 text-sm mt-1">Serving the East Coast and beyond</div>
-            <a href="https://maps.google.com/?q=2503D+N+Harrison+St+Arlington+VA+22207" target="_blank" rel="noopener noreferrer" className="inline-block text-emerald-700 hover:underline font-medium text-sm mt-2">
+            {/* <a href="https://maps.google.com/?q=2503D+N+Harrison+St+Arlington+VA+22207" target="_blank" rel="noopener noreferrer" className="inline-block text-emerald-700 hover:underline font-medium text-sm mt-2">
               Open in Google Maps
-            </a>
+            </a> */}
           </div>
         </section>
 
